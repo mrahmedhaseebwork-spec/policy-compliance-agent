@@ -1,0 +1,356 @@
+{
+  "total": 36,
+  "accuracy": 0.1944,
+  "citation_accuracy": 0.125,
+  "escalation_rate": 0.9167,
+  "false_negatives": 0,
+  "false_positives": 0,
+  "by_category": {
+    "access-control": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "ambiguous": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "breach": {
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333
+    },
+    "consent": {
+      "correct": 0,
+      "total": 3,
+      "accuracy": 0.0
+    },
+    "minimisation": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "multi-issue": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "out-of-scope": {
+      "correct": 2,
+      "total": 2,
+      "accuracy": 1.0
+    },
+    "processors": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "profiling": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "purpose": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "retention": {
+      "correct": 0,
+      "total": 3,
+      "accuracy": 0.0
+    },
+    "rights": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "security": {
+      "correct": 1,
+      "total": 3,
+      "accuracy": 0.3333
+    },
+    "special-category": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    },
+    "transfers": {
+      "correct": 1,
+      "total": 2,
+      "accuracy": 0.5
+    },
+    "transparency": {
+      "correct": 0,
+      "total": 2,
+      "accuracy": 0.0
+    }
+  },
+  "failures": [
+    {
+      "case_id": "EV-001",
+      "category": "retention",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-002",
+      "category": "retention",
+      "expected": "compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-003",
+      "category": "retention",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-004",
+      "category": "consent",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-005",
+      "category": "consent",
+      "expected": "compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-006",
+      "category": "consent",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-007",
+      "category": "security",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence",
+        "weak_retrieval"
+      ]
+    },
+    {
+      "case_id": "EV-009",
+      "category": "security",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-010",
+      "category": "breach",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-012",
+      "category": "breach",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-013",
+      "category": "purpose",
+      "expected": "compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-014",
+      "category": "purpose",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-015",
+      "category": "minimisation",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-016",
+      "category": "minimisation",
+      "expected": "compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-017",
+      "category": "access-control",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-018",
+      "category": "access-control",
+      "expected": "compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-019",
+      "category": "special-category",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-020",
+      "category": "special-category",
+      "expected": "compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-021",
+      "category": "transfers",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-023",
+      "category": "processors",
+      "expected": "compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-024",
+      "category": "processors",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-025",
+      "category": "rights",
+      "expected": "compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-026",
+      "category": "rights",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-027",
+      "category": "transparency",
+      "expected": "compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-028",
+      "category": "transparency",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-033",
+      "category": "profiling",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-034",
+      "category": "profiling",
+      "expected": "compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    },
+    {
+      "case_id": "EV-035",
+      "category": "multi-issue",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "fabricated_citation"
+      ]
+    },
+    {
+      "case_id": "EV-036",
+      "category": "multi-issue",
+      "expected": "non_compliant",
+      "actual": "needs_review",
+      "flags": [
+        "low_confidence"
+      ]
+    }
+  ],
+  "decider": "heuristic",
+  "run_at": "20261216T003418Z"
+}

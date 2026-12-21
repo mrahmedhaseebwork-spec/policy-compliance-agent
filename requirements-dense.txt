@@ -1,0 +1,3 @@
+# Optional: enables dense (semantic) retrieval alongside BM25.
+# Install with: pip install -r requirements-dense.txt
+sentence-transformers>=3.0
